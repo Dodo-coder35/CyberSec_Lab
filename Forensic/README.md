@@ -1,118 +1,118 @@
+
 # PyForensic Scanner
 
 ## Description
 
-PyForensic Scanner est un outil d'analyse forensique développé en Python permettant de collecter des informations et des artefacts numériques sur un système Windows dans le cadre d'une investigation numérique.
+PyForensic Scanner is a forensic analysis tool developed in Python that collects information and digital artifacts from a Windows system as part of a digital investigation.
 
-L'application dispose d'une interface graphique permettant de sélectionner différents éléments à analyser, de générer un rapport d'analyse et de l'exporter au format PDF.
-
----
-
-## Objectifs
-
-* Automatiser la collecte d'informations sur un système Windows.
-* Faciliter une première analyse forensique d'une machine.
-* Centraliser les résultats d'analyse dans un rapport exploitable.
-* Mettre en pratique les techniques de collecte d'artefacts utilisées en cybersécurité.
+The application provides a graphical interface to select different elements to analyze, generate an analysis report, and export it in PDF format.
 
 ---
 
-## Fonctionnalités
+## Objectives
 
-### Analyse système
-
-**Processus actifs**
-
-* Liste des processus en cours d'exécution.
-* Affichage du PID et du nom des processus.
-
-**Utilisateurs Windows**
-
-* Collecte des profils utilisateurs présents sur la machine.
-
-**Registre Windows**
-
-* Analyse des clés de démarrage :
-
-  * Run
-  * RunOnce
+* Automate information collection on a Windows system.  
+* Facilitate an initial forensic analysis of a machine.  
+* Centralize analysis results into a usable report.  
+* Apply artifact collection techniques used in cybersecurity.  
 
 ---
 
-### Analyse des artefacts Windows
+## Features
+
+### System Analysis
+
+**Active Processes**
+
+* List of running processes.  
+* Display of PID and process names.  
+
+**Windows Users**
+
+* Collection of user profiles present on the machine.  
+
+**Windows Registry**
+
+* Analysis of startup keys:  
+  * Run  
+  * RunOnce  
+
+---
+
+### Windows Artifacts Analysis
 
 **Prefetch**
 
-* Collecte des fichiers présents dans le dossier Windows Prefetch.
+* Collection of files in the Windows Prefetch folder.  
 
-**Journaux Windows**
+**Windows Logs**
 
-* Analyse des fichiers de logs système Windows (`.evtx`).
+* Analysis of Windows system log files (`.evtx`).  
 
 **Shellbags**
 
-* Collecte des traces liées à l'exploration des dossiers Windows.
+* Collection of traces related to Windows folder exploration.  
 
 **JumpLists**
 
-* Analyse des raccourcis et traces d'utilisation récentes.
+* Analysis of shortcuts and recent usage traces.  
 
-**Fichiers récents**
+**Recent Files**
 
-* Collecte des fichiers récemment ouverts.
-
----
-
-### Analyse navigateur
-
-Analyse de l'historique de navigation :
-
-* Google Chrome
-* Microsoft Edge
-
-Informations collectées :
-
-* URL visitées
-* Titres des pages consultées
+* Collection of recently opened files.  
 
 ---
 
-### Analyse réseau
+### Browser Analysis
 
-* Identification des connexions réseau actives.
-* Association des connexions aux processus correspondants.
+Browsing history analysis for:
 
----
+* Google Chrome  
+* Microsoft Edge  
 
-## Génération de rapports
+Collected information:
 
-L'application permet :
-
-* La génération automatique d'un rapport d'analyse.
-* Le calcul d'une empreinte SHA-256 du rapport.
-* L'exportation du rapport au format PDF.
+* Visited URLs  
+* Page titles  
 
 ---
 
-## Technologies utilisées
+### Network Analysis
 
-* Python 3
-* Tkinter (interface graphique)
-* psutil (informations système et réseau)
-* WinReg (analyse du registre Windows)
-* SQLite (lecture des historiques navigateur)
-* ReportLab (génération de fichiers PDF)
+* Identification of active network connections.  
+* Mapping connections to corresponding processes.  
+
+---
+
+## Report Generation
+
+The application allows:
+
+* Automatic generation of an analysis report.  
+* Calculation of a SHA-256 hash of the report.  
+* Export of the report in PDF format.  
+
+---
+
+## Technologies Used
+
+* Python 3  
+* Tkinter (GUI)  
+* psutil (system and network information)  
+* WinReg (Windows registry analysis)  
+* SQLite (browser history reading)  
+* ReportLab (PDF generation)  
 
 ---
 
 ## Installation
 
-### Prérequis
+### Prerequisites
 
-* Python 3.x
-* Système Windows
+* Python 3.x  
+* Windows system  
 
-Installer les dépendances :
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -120,11 +120,11 @@ pip install -r requirements.txt
 
 ---
 
-## Exécution
+## Execution
 
-L'application nécessite des privilèges administrateur.
+The application requires administrator privileges.
 
-Lancer l'application :
+Run the application:
 
 ```bash
 python main.py
@@ -132,7 +132,7 @@ python main.py
 
 ---
 
-## Structure du projet
+## Project Structure
 
 ```
 PyForensic-Scanner/
@@ -144,26 +144,27 @@ PyForensic-Scanner/
 
 ---
 
-## Limites actuelles
+## Current Limitations
 
-* L'outil est conçu principalement pour les systèmes Windows.
-* Certaines analyses nécessitent des privilèges administrateur.
-* L'application réalise une collecte d'informations et ne remplace pas une suite forensic professionnelle.
-
----
-
-## Auteurs
-
-Développé par :
-
-
-* OUEDRAOGO Dorcas
-
-Version : 1.1
-Date : Juin 2025
+* The tool is primarily designed for Windows systems.  
+* Some analyses require administrator privileges.  
+* The application performs information collection and does not replace a professional forensic suite.  
 
 ---
 
-## Licence
+## Authors
 
-Projet développé dans un cadre d'apprentissage et d'expérimentation en cybersécurité.
+Developed by:  
+
+* OUEDRAOGO Dorcas  
+
+Version: 1.1  
+Date: June 2025  
+
+---
+
+## License
+
+Project developed in a learning and experimentation context in cybersecurity.  
+
+---
